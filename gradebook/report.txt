@@ -1,0 +1,15 @@
+GRADEBOOK REPORT
+================
+
+Ada | Python | 91 | A
+Chi | Python | 85 | B
+Tolu | Python | 78 | C
+Emeka | Python | 64 | D
+
+CLASS STATISTICS
+================
+Number of students: 4
+Mean score:  79.50
+Median score:  81.50
+Highest score: 91
+Lowest score: 64
